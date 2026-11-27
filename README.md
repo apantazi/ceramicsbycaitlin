@@ -47,7 +47,7 @@ Studio photos open in a large viewer; video cards open real MP4 videos with play
 
 All 39 new HEIC photos (IMG_3739 through IMG_3794, including the three late-added forest bowl views) were visually reviewed and added as 20 pottery entries. The gallery now includes four planters, dog bowls and dishes, new statement and nature-inspired mugs, a pair of forest mugs, a handleless cup, and the forest bowl. Titles are descriptive; measurements, prices, availability, and care instructions remain for Caitlin to supply. Original HEIC files are preserved in the ignored originals folder.
 
-The new public JPEGs have descriptive filenames in `images/`, a maximum edge of 1600 pixels, progressive encoding, and no EXIF location metadata. The forest bowl interior is the lead photo.
+The new public JPEGs have descriptive filenames in `images/`, a maximum edge of 1600 pixels, progressive encoding, and no EXIF location metadata. The lead photo is `images/IMG_3267.jpg`, the sage-green and blue bowl with carved hills and evergreen trees.
 
 Each new image has its own description in the piece’s `imageAlts` map, keyed by its image path. The gallery, enlarged photo, and thumbnail button labels use that description; older entries fall back to `alt`. The enlarged image description updates when a different thumbnail is selected. The local editor exposes a description for each photo and retains the default description as a fallback. Dimensions and sales fields were not inferred from photographs.
 
