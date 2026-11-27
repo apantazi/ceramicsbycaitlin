@@ -16,3 +16,5 @@ header,main,footer{max-width:1280px}.intro{padding-top:25px;padding-bottom:65px;
 .contact-strip{justify-content:center;gap:48px;text-align:center}@media(max-width:600px){.contact-strip{gap:26px}}
 
 .bluesky-icon{width:18px;height:18px;flex-shrink:0}.bluesky-link{display:inline-flex;align-items:center;gap:9px}.studio-viewer-footer{justify-content:center;padding:18px 25px}footer{flex-wrap:wrap}footer>span{margin-right:auto}@media(max-width:600px){nav{flex-wrap:wrap;column-gap:20px;row-gap:15px}.bluesky-icon{width:16px;height:16px}.studio-viewer-footer{align-items:center;flex-direction:row;padding:16px}footer{gap:18px}}
+
+.contact-strip{flex-wrap:wrap}.contact-email{font-size:1rem;line-height:1.5;overflow-wrap:anywhere}.contact-strip .contact-email{flex-basis:100%;text-decoration:underline;text-underline-offset:4px;margin-top:-24px}@media(max-width:600px){.contact-strip .contact-email{margin-top:0}}

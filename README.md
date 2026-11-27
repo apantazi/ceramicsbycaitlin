@@ -1,8 +1,10 @@
 # Ceramics by Caitlin
 
-Run `npm start`. Portfolio: http://localhost:5173. Editor: http://localhost:5173/admin.html.
+Online editor: https://ceramicsbycaitlin.com/admin/. It links to Pages CMS, which uses GitHub sign-in. Follow [Caitlin’s editor guide](CAITLIN-EDITOR.md) for the one-time repository authorization and editing routine.
 
-## Caitlin’s editing routine
+For local work, run `npm start`. Portfolio: http://localhost:5173. Optional local editor: http://localhost:5173/admin.html.
+
+## Optional local editing routine
 
 1. Open the editor and choose a pot.
 2. Enter height, width/diameter, capacity (including units), description, and a default photo description. Describe each photo separately below its preview.
@@ -29,7 +31,7 @@ Run `npm run build` to create the public site in `dist`. The deployment includes
 
 Instagram remains the contact and repeat-order route. Custom ordering is not offered on the site.
 
-The editor is a local backend bound to 127.0.0.1, with same-origin writes and a backup on save. It has no public login. Do not expose this server or deploy the editor as a public backend. A hosted editor needs authenticated hosting before Caitlin can update the public site from any device.
+The optional local editor is a backend bound to 127.0.0.1, with same-origin writes and a backup on save. It has no public login. Do not expose this server or deploy the editor as a public backend. The online editor instead uses Pages CMS and GitHub authorization; its GitHub App must be enabled for this repository before remote saving works.
 
 ## Photo presentation and studio media
 
@@ -49,6 +51,12 @@ All 39 new HEIC photos (IMG_3739 through IMG_3794, including the three late-adde
 
 The new public JPEGs have descriptive filenames in `images/`, a maximum edge of 1600 pixels, progressive encoding, and no EXIF location metadata. The lead photo is `images/IMG_3267.jpg`, the sage-green and blue bowl with carved hills and evergreen trees.
 
-Each new image has its own description in the piece’s `imageAlts` map, keyed by its image path. The gallery, enlarged photo, and thumbnail button labels use that description; older entries fall back to `alt`. The enlarged image description updates when a different thumbnail is selected. The local editor exposes a description for each photo and retains the default description as a fallback. Dimensions and sales fields were not inferred from photographs.
+Each image has its own description beside its `src` in the catalog’s `photos` list. The build supplies the gallery’s `images` list and `imageAlts` map. The gallery, enlarged photo, and thumbnail button labels use that description; older entries fall back to `alt`. The enlarged image description updates when a different thumbnail is selected. The local editor exposes a description for each photo and retains the default description as a fallback. Dimensions and sales fields were not inferred from photographs.
 
 The nature-inspired mug collection is headed **Nature, carved in clay**. The statement-mug heading and catalog titles use Caitlin’s wording: **No corporate goon makes me use AI**.
+
+## Online editing and contact
+
+`.pages.yml` defines the Pages CMS forms for the pottery catalog and home page/contact settings. `site.json` supplies the main photo, its alt text, and the public email. `scripts/site-data.js` validates these settings and preserves compatibility with the optional local editor. The static `/admin/` page contains only a link and instructions; it does not expose the local save API or any credentials.
+
+The contact section and footer link to `ceramicsbycaitlinmcglade@gmail.com`. GitHub repository write access and the Pages CMS GitHub App authorization are required to enable remote editing. Adding the configuration does not by itself activate an account. See [CAITLIN-EDITOR.md](CAITLIN-EDITOR.md) for setup, photo-format limits, and publication behavior.

@@ -31,7 +31,7 @@ document.querySelector('#new-piece').onclick=()=>{selected={id:crypto.randomUUID
 const categoryField=document.querySelector('#categories');categoryField.value=catalog.categories.join('\n');
 categoryField.addEventListener('change',()=>{const values=[...new Set(categoryField.value.split('\n').map(s=>s.trim()).filter(Boolean))];if(!values.length||catalog.pieces.some(p=>!values.includes(p.category))){status.textContent='Keep at least one category and all categories currently used by pots.';categoryField.value=catalog.categories.join('\n');return;}catalog.categories=values;dirty=true;renderForm();status.textContent='Categories updated in draft. Save website to apply.';});
 document.querySelector('#save').onclick=async()=>{
- if(catalog.pieces.some(p=>!p.title.trim()||!p.images.length||p.images.some(i=>!/^images\/[\w .-]+\.(jpg|png|webp)$/i.test(i)))){status.textContent='Each pot needs a name and at least one JPG, PNG, or WebP path in images/.';return;}
+ if(catalog.pieces.some(p=>!p.title.trim()||!p.images.length||p.images.some(i=>!/^images\/[\w .-]+\.(jpe?g|png|webp)$/i.test(i)))){status.textContent='Each pot needs a name and at least one JPG, PNG, or WebP path in images/.';return;}
  const button=document.querySelector('#save');button.disabled=true;status.textContent='Saving…';
  try{const response=await fetch('/api/catalog',{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(catalog)});if(!response.ok)throw Error('Save failed. Run npm start and open the editor on localhost.');dirty=false;status.textContent='Saved to website files. Refresh the portfolio to see changes.';}catch(error){status.textContent=error.message;}finally{button.disabled=false;}
 };

@@ -1,0 +1,121 @@
+media:
+  input: images
+  output: /images
+  extensions: [jpg, jpeg, png, webp]
+  rename: random
+
+settings:
+  content:
+    merge: true
+
+content:
+  - name: pottery
+    label: Pottery catalog
+    type: file
+    path: catalog.json
+    format: json
+    fields:
+      - name: categories
+        label: Categories
+        type: string
+        list: true
+        readonly: true
+        description: Ask the site maintainer to add a new category to the editor's dropdown too.
+      - name: pieces
+        label: Pottery
+        type: object
+        required: true
+        list:
+          min: 1
+          collapsible:
+            collapsed: true
+            summary: "{title}"
+        fields:
+          - name: id
+            type: uuid
+            hidden: true
+          - name: title
+            label: Piece name
+            type: string
+            required: true
+          - name: category
+            label: Category
+            type: select
+            required: true
+            options:
+              values: [Mugs, Bowls, Kitchen utensil holders, Planters, "Dog bowls & dishes"]
+          - name: purpose
+            label: Drink your coffee with a purpose
+            type: boolean
+            default: false
+          - name: published
+            label: Show on website
+            type: boolean
+            default: false
+            description: Saving a visible pot starts publishing it to the website.
+          - name: photos
+            label: Photos and descriptions
+            type: object
+            required: true
+            list:
+              min: 1
+              collapsible:
+                collapsed: false
+                summary: "Photo {index}: {alt}"
+            fields:
+              - name: src
+                label: Photo
+                type: image
+                required: true
+              - name: alt
+                label: Describe this photo for accessibility
+                type: text
+                required: true
+                description: Describe the visible colors, carvings, lettering, or interior. The first photo is the cover; put your favorite view first.
+          - name: description
+            label: About this piece
+            type: text
+          - name: height
+            label: Height, including units
+            type: string
+          - name: width
+            label: Width or diameter, including units
+            type: string
+          - name: capacity
+            label: Capacity, including units
+            type: string
+          - name: price
+            label: Price, including currency
+            type: string
+          - name: availability
+            label: Availability
+            type: string
+            description: For example, Available, Sold, or Ask about a repeat order.
+          - name: care
+            label: Confirmed care instructions
+            type: text
+          - name: shipping
+            label: Shipping or pickup details
+            type: text
+          - name: alt
+            label: Default photo description
+            type: string
+            hidden: true
+  - name: home
+    label: Home page & contact
+    type: file
+    path: site.json
+    format: json
+    fields:
+      - name: mainImage
+        label: Main photo
+        type: image
+        required: true
+      - name: mainImageAlt
+        label: Describe the main photo for accessibility
+        type: text
+        required: true
+      - name: contactEmail
+        label: Public contact email
+        type: string
+        required: true
