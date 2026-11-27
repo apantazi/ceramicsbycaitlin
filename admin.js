@@ -9,7 +9,14 @@ function renderList() {
 }
 function preview() {
  const box=document.querySelector('#photo-preview');box.replaceChildren();
- selected.images.forEach(src=>{const img=document.createElement('img');img.src=src;img.alt=selected.alt||'Pottery preview';box.append(img);});
+ selected.images.forEach((src,index)=>{
+  const card=document.createElement('div');card.className='photo-edit';
+  const img=document.createElement('img');img.src=src;img.alt=selected.imageAlts?.[src]||selected.alt||'Pottery preview';
+  const label=document.createElement('label');label.textContent='Photo '+(index+1)+' description';
+  const input=document.createElement('textarea');input.rows=3;input.value=selected.imageAlts?.[src]||'';input.placeholder=selected.alt||'Describe this view of the pot.';
+  input.addEventListener('input',event=>{event.stopPropagation();selected.imageAlts??={};if(input.value.trim())selected.imageAlts[src]=input.value;else delete selected.imageAlts[src];img.alt=input.value.trim()||selected.alt||'Pottery preview';dirty=true;status.textContent='Unsaved changes';});
+  label.append(input);card.append(img,label);box.append(card);
+ });
 }
 function renderForm() {
  const select=form.elements.category;select.replaceChildren();catalog.categories.forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;select.append(o);});
@@ -18,7 +25,7 @@ function renderForm() {
  form.elements.images.value=selected.images.join('\n');preview();
 }
 form.addEventListener('submit',e=>e.preventDefault());
-form.addEventListener('input',()=>{textFields.forEach(k=>selected[k]=form.elements[k].value);selected.purpose=form.elements.purpose.checked;selected.published=form.elements.published.checked;selected.images=form.elements.images.value.split('\n').map(s=>s.trim()).filter(Boolean);dirty=true;status.textContent='Unsaved changes';renderList();preview();});
+form.addEventListener('input',event=>{textFields.forEach(k=>selected[k]=form.elements[k].value);selected.purpose=form.elements.purpose.checked;selected.published=form.elements.published.checked;selected.images=form.elements.images.value.split('\n').map(s=>s.trim()).filter(Boolean);dirty=true;status.textContent='Unsaved changes';renderList();if(['images','alt'].includes(event.target.name))preview();});
 document.querySelector('#hide-piece').onclick=()=>{selected.published=false;dirty=true;renderForm();renderList();status.textContent='Hidden in draft. Save website to apply.';};
 document.querySelector('#new-piece').onclick=()=>{selected={id:crypto.randomUUID(),title:'New pot',category:catalog.categories[0],purpose:false,published:false,images:[],height:'',width:'',capacity:'',description:'',alt:'',price:'',availability:'',care:'',shipping:''};catalog.pieces.push(selected);dirty=true;renderForm();renderList();status.textContent='New draft. Add photos before saving.';};
 const categoryField=document.querySelector('#categories');categoryField.value=catalog.categories.join('\n');
