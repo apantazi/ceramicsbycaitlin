@@ -864,7 +864,7 @@ window.CATALOG = {
     {
       "id": "35",
       "title": "Bad Kitty cat food and water bowl",
-      "category": "Bowls",
+      "category": "Dog bowls & dishes",
       "purpose": false,
       "published": true,
       "description": "Cat food and water bowl with “BAD KITTY” carved into its base. The only available photo shows the underside.",
@@ -885,11 +885,11 @@ window.CATALOG = {
     },
     {
       "id": "36",
-      "title": "Carved mountain bowl with dark interior",
+      "title": "Dark-interior carved bowl",
       "category": "Bowls",
       "purpose": false,
       "published": true,
-      "description": "Speckled brown bowl with a dark reddish glazed interior, carved mountain and evergreen design, and a deep blue ribbed band.",
+      "description": "Wide speckled brown bowl with a dark reddish glazed interior.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -899,14 +899,10 @@ window.CATALOG = {
       "shipping": "",
       "alt": "",
       "images": [
-        "images/carved-evergreen-bowl-side.jpg",
-        "images/carved-evergreen-bowl-interior-dark.jpg",
-        "images/carved-evergreen-bowl-base-dark.jpg"
+        "images/carved-evergreen-bowl-interior-dark.jpg"
       ],
       "imageAlts": {
-        "images/carved-evergreen-bowl-side.jpg": "Side view of a wide speckled brown bowl with carved evergreen trees and mountain peaks above a dark blue ribbed band.",
-        "images/carved-evergreen-bowl-interior-dark.jpg": "View into the wide brown bowl, showing its dark reddish glaze and the carved mountain and evergreen pattern on the outer wall.",
-        "images/carved-evergreen-bowl-base-dark.jpg": "Underside view of the speckled brown bowl, showing carved teal bands, narrow grooves and deep blue vertical ribbing along the outer wall."
+        "images/carved-evergreen-bowl-interior-dark.jpg": "View into the wide speckled brown bowl, showing its dark reddish glaze and a small section of teal carved decoration along the outer rim."
       }
     },
     {
@@ -935,11 +931,11 @@ window.CATALOG = {
     },
     {
       "id": "38",
-      "title": "Mountain sunrise mug",
+      "title": "Mountain and evergreen mug with dark interior",
       "category": "Mugs",
       "purpose": false,
       "published": true,
-      "description": "Speckled brown mug with a dark glazed interior and a hand-carved teal mountain-and-sun design.",
+      "description": "Speckled brown handled mug with a dark glazed interior and carved teal mountain and evergreen designs.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -950,18 +946,16 @@ window.CATALOG = {
       "alt": "",
       "images": [
         "images/mountain-sunrise-mug.jpg",
-        "images/mountain-sunrise-mug-interior.jpg",
-        "images/mountain-sunrise-mug-detail.jpg"
+        "images/mountain-sunrise-mug-interior.jpg"
       ],
       "imageAlts": {
-        "images/mountain-sunrise-mug.jpg": "Speckled brown handled mug with teal carved mountain peaks and a rising sun.",
-        "images/mountain-sunrise-mug-interior.jpg": "Overhead view of the speckled brown mountain mug showing its dark glazed interior and carved teal design around the outside.",
-        "images/mountain-sunrise-mug-detail.jpg": "Close view of the mug’s carved teal sun rising over mountain peaks, with short radiating marks."
+        "images/mountain-sunrise-mug.jpg": "Speckled brown handled mug with a dark glazed interior and carved teal mountain and evergreen designs.",
+        "images/mountain-sunrise-mug-interior.jpg": "Overhead view into the speckled brown mug, showing its dark glazed interior and carved teal design around the outside."
       }
     },
     {
       "id": "39",
-      "title": "Blue sun mug with pink interior",
+      "title": "Speckled sun-and-mountain mug with pink interior",
       "category": "Mugs",
       "purpose": false,
       "published": true,
@@ -1027,11 +1021,11 @@ window.CATALOG = {
     },
     {
       "id": "42",
-      "title": "Carved forest planter",
-      "category": "Planters",
+      "title": "Carved forest bowl",
+      "category": "Bowls",
       "purpose": false,
       "published": true,
-      "description": "Speckled brown planter with carved teal mountain and evergreen motifs above a dark blue ribbed band.",
+      "description": "Speckled brown bowl with a carved teal mountain and evergreen design above a dark blue ribbed band.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -1041,10 +1035,10 @@ window.CATALOG = {
       "shipping": "",
       "alt": "",
       "images": [
-        "images/carved-forest-planter.jpg"
+        "images/carved-forest-bowl.jpg"
       ],
       "imageAlts": {
-        "images/carved-forest-planter.jpg": "Speckled brown planter with a carved teal mountain and evergreen design above a dark blue ribbed band."
+        "images/carved-forest-bowl.jpg": "Speckled brown bowl with a carved teal mountain and evergreen design above a dark blue ribbed band."
       }
     },
     {
@@ -1069,6 +1063,52 @@ window.CATALOG = {
       "imageAlts": {
         "images/carved-evergreen-bowl-interior-pink.jpg": "Overhead view into the wide speckled brown bowl, showing its glossy pink interior.",
         "images/carved-evergreen-bowl-base-pink.jpg": "Underside of the brown bowl, with a repeating carved green tree pattern and deep blue vertical grooves."
+      }
+    },
+    {
+      "id": "44",
+      "title": "Pink-interior sunrise mug",
+      "category": "Mugs",
+      "purpose": false,
+      "published": true,
+      "description": "Brown mug with a glossy pink interior and a carved blue sun over mountain lines.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/pink-interior-sunrise-mug.jpg"
+      ],
+      "imageAlts": {
+        "images/pink-interior-sunrise-mug.jpg": "Brown mug with a glossy pink interior and a carved blue sun and mountain pattern on its side."
+      }
+    },
+    {
+      "id": "45",
+      "title": "Mountain and sun bowl with blue ribbing",
+      "category": "Bowls",
+      "purpose": false,
+      "published": true,
+      "description": "Speckled brown bowl with carved mountain and evergreen motifs, a rising sun, and a deep blue ribbed band.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/carved-evergreen-bowl-base-dark.jpg",
+        "images/carved-evergreen-bowl-side.jpg"
+      ],
+      "imageAlts": {
+        "images/carved-evergreen-bowl-base-dark.jpg": "Underside view of the speckled brown bowl, showing carved teal bands and grooves, deep blue vertical ribbing and a mountain-and-tree pattern.",
+        "images/carved-evergreen-bowl-side.jpg": "Side view of a wide speckled brown bowl with carved evergreen trees, mountain peaks and a rising sun above a dark blue ribbed band."
       }
     }
   ]

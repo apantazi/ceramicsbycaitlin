@@ -968,7 +968,7 @@
     {
       "id": "35",
       "title": "Bad Kitty cat food and water bowl",
-      "category": "Bowls",
+      "category": "Dog bowls & dishes",
       "purpose": false,
       "published": true,
       "photos": [
@@ -988,25 +988,17 @@
     },
     {
       "id": "36",
-      "title": "Carved mountain bowl with dark interior",
+      "title": "Dark-interior carved bowl",
       "category": "Bowls",
       "purpose": false,
       "published": true,
       "photos": [
         {
-          "src": "/images/carved-evergreen-bowl-side.jpg",
-          "alt": "Side view of a wide speckled brown bowl with carved evergreen trees and mountain peaks above a dark blue ribbed band."
-        },
-        {
           "src": "/images/carved-evergreen-bowl-interior-dark.jpg",
-          "alt": "View into the wide brown bowl, showing its dark reddish glaze and the carved mountain and evergreen pattern on the outer wall."
-        },
-        {
-          "src": "/images/carved-evergreen-bowl-base-dark.jpg",
-          "alt": "Underside view of the speckled brown bowl, showing carved teal bands, narrow grooves and deep blue vertical ribbing along the outer wall."
+          "alt": "View into the wide speckled brown bowl, showing its dark reddish glaze and a small section of teal carved decoration along the outer rim."
         }
       ],
-      "description": "Speckled brown bowl with a dark reddish glazed interior, carved mountain and evergreen design, and a deep blue ribbed band.",
+      "description": "Wide speckled brown bowl with a dark reddish glazed interior.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -1042,25 +1034,21 @@
     },
     {
       "id": "38",
-      "title": "Mountain sunrise mug",
+      "title": "Mountain and evergreen mug with dark interior",
       "category": "Mugs",
       "purpose": false,
       "published": true,
       "photos": [
         {
           "src": "/images/mountain-sunrise-mug.jpg",
-          "alt": "Speckled brown handled mug with teal carved mountain peaks and a rising sun."
+          "alt": "Speckled brown handled mug with a dark glazed interior and carved teal mountain and evergreen designs."
         },
         {
           "src": "/images/mountain-sunrise-mug-interior.jpg",
-          "alt": "Overhead view of the speckled brown mountain mug showing its dark glazed interior and carved teal design around the outside."
-        },
-        {
-          "src": "/images/mountain-sunrise-mug-detail.jpg",
-          "alt": "Close view of the mug’s carved teal sun rising over mountain peaks, with short radiating marks."
+          "alt": "Overhead view into the speckled brown mug, showing its dark glazed interior and carved teal design around the outside."
         }
       ],
-      "description": "Speckled brown mug with a dark glazed interior and a hand-carved teal mountain-and-sun design.",
+      "description": "Speckled brown handled mug with a dark glazed interior and carved teal mountain and evergreen designs.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -1071,7 +1059,7 @@
     },
     {
       "id": "39",
-      "title": "Blue sun mug with pink interior",
+      "title": "Speckled sun-and-mountain mug with pink interior",
       "category": "Mugs",
       "purpose": false,
       "published": true,
@@ -1134,17 +1122,17 @@
     },
     {
       "id": "42",
-      "title": "Carved forest planter",
-      "category": "Planters",
+      "title": "Carved forest bowl",
+      "category": "Bowls",
       "purpose": false,
       "published": true,
       "photos": [
         {
-          "src": "/images/carved-forest-planter.jpg",
-          "alt": "Speckled brown planter with a carved teal mountain and evergreen design above a dark blue ribbed band."
+          "src": "/images/carved-forest-bowl.jpg",
+          "alt": "Speckled brown bowl with a carved teal mountain and evergreen design above a dark blue ribbed band."
         }
       ],
-      "description": "Speckled brown planter with carved teal mountain and evergreen motifs above a dark blue ribbed band.",
+      "description": "Speckled brown bowl with a carved teal mountain and evergreen design above a dark blue ribbed band.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -1170,6 +1158,52 @@
         }
       ],
       "description": "Wide speckled brown bowl with a glossy pink interior and a carved evergreen pattern with blue ribbed bands on the outside.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": ""
+    },
+    {
+      "id": "44",
+      "title": "Pink-interior sunrise mug",
+      "category": "Mugs",
+      "purpose": false,
+      "published": true,
+      "photos": [
+        {
+          "src": "/images/pink-interior-sunrise-mug.jpg",
+          "alt": "Brown mug with a glossy pink interior and a carved blue sun and mountain pattern on its side."
+        }
+      ],
+      "description": "Brown mug with a glossy pink interior and a carved blue sun over mountain lines.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": ""
+    },
+    {
+      "id": "45",
+      "title": "Mountain and sun bowl with blue ribbing",
+      "category": "Bowls",
+      "purpose": false,
+      "published": true,
+      "photos": [
+        {
+          "src": "/images/carved-evergreen-bowl-base-dark.jpg",
+          "alt": "Underside view of the speckled brown bowl, showing carved teal bands and grooves, deep blue vertical ribbing and a mountain-and-tree pattern."
+        },
+        {
+          "src": "/images/carved-evergreen-bowl-side.jpg",
+          "alt": "Side view of a wide speckled brown bowl with carved evergreen trees, mountain peaks and a rising sun above a dark blue ribbed band."
+        }
+      ],
+      "description": "Speckled brown bowl with carved mountain and evergreen motifs, a rising sun, and a deep blue ribbed band.",
       "height": "",
       "width": "",
       "capacity": "",
