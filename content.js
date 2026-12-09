@@ -863,11 +863,11 @@ window.CATALOG = {
     },
     {
       "id": "35",
-      "title": "Bao Kitty mountain bowls",
+      "title": "Bad Kitty cat food and water bowl",
       "category": "Bowls",
       "purpose": false,
       "published": true,
-      "description": "Two speckled brown bowls on matching saucers, with carved mountain and evergreen scenes in teal and deep blue. One base is inscribed “BAO KITTY.”",
+      "description": "Cat food and water bowl with “BAD KITTY” carved into its base. The only available photo shows the underside.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -877,23 +877,19 @@ window.CATALOG = {
       "shipping": "",
       "alt": "",
       "images": [
-        "images/bao-kitty-bowls-pair.jpg",
-        "images/bao-kitty-bowl-side.jpg",
-        "images/bao-kitty-bowl-base.jpg"
+        "images/bad-kitty-cat-bowl.jpg"
       ],
       "imageAlts": {
-        "images/bao-kitty-bowls-pair.jpg": "Pair of speckled brown bowls on matching saucers, decorated with teal mountain scenes above dark blue ribbed bands; the left bowl has a pink glazed interior.",
-        "images/bao-kitty-bowl-side.jpg": "Speckled brown bowl with carved mountain peaks and evergreen shapes above a dark blue ribbed band.",
-        "images/bao-kitty-bowl-base.jpg": "Underside of a speckled brown bowl with green and blue carved bands and the hand-carved inscription “BAO KITTY.”"
+        "images/bad-kitty-cat-bowl.jpg": "Underside of the speckled brown cat food and water bowl, with “BAD KITTY” carved in teal across the base."
       }
     },
     {
       "id": "36",
-      "title": "Carved evergreen bowls",
+      "title": "Carved mountain bowl with dark interior",
       "category": "Bowls",
       "purpose": false,
       "published": true,
-      "description": "Speckled brown bowls with carved evergreen and mountain patterns, deep blue ribbed bands and differently glazed interiors, one dark and one pink.",
+      "description": "Speckled brown bowl with a dark reddish glazed interior, carved mountain and evergreen design, and a deep blue ribbed band.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -905,16 +901,12 @@ window.CATALOG = {
       "images": [
         "images/carved-evergreen-bowl-side.jpg",
         "images/carved-evergreen-bowl-interior-dark.jpg",
-        "images/carved-evergreen-bowl-base-dark.jpg",
-        "images/carved-evergreen-bowl-interior-pink.jpg",
-        "images/carved-evergreen-bowl-base-pink.jpg"
+        "images/carved-evergreen-bowl-base-dark.jpg"
       ],
       "imageAlts": {
-        "images/carved-evergreen-bowl-side.jpg": "Side view of a wide brown bowl with carved evergreen trees and mountain peaks above a dark blue ribbed band.",
-        "images/carved-evergreen-bowl-interior-dark.jpg": "Interior of a wide brown bowl with a dark reddish glaze and carved green mountain shapes around the outside.",
-        "images/carved-evergreen-bowl-base-dark.jpg": "Underside of a speckled brown bowl with carved green and blue bands, vertical grooves and a pine-tree pattern.",
-        "images/carved-evergreen-bowl-interior-pink.jpg": "Wide bowl viewed from above, showing a glossy pink interior and a speckled brown rim.",
-        "images/carved-evergreen-bowl-base-pink.jpg": "Underside of a speckled brown bowl with deep blue vertical grooves and a repeating carved green tree pattern."
+        "images/carved-evergreen-bowl-side.jpg": "Side view of a wide speckled brown bowl with carved evergreen trees and mountain peaks above a dark blue ribbed band.",
+        "images/carved-evergreen-bowl-interior-dark.jpg": "View into the wide brown bowl, showing its dark reddish glaze and the carved mountain and evergreen pattern on the outer wall.",
+        "images/carved-evergreen-bowl-base-dark.jpg": "Underside view of the speckled brown bowl, showing carved teal bands, narrow grooves and deep blue vertical ribbing along the outer wall."
       }
     },
     {
@@ -938,7 +930,7 @@ window.CATALOG = {
       ],
       "imageAlts": {
         "images/go-outside-mountain-cups.jpg": "Three white handleless cups with carved pale green mountain scenes; the center cup reads “GO OUTSIDE.”",
-        "images/go-outside-mountain-cups-detail.jpg": "The three white mountain cups turned to show their carved designs; “GO OUTSIDE” is inscribed around the foot of the inverted center cup."
+        "images/go-outside-mountain-cups-detail.jpg": "Three white handleless mountain cups turned to show their bases and reverse sides; the center cup is upside down."
       }
     },
     {
@@ -995,7 +987,7 @@ window.CATALOG = {
       "category": "Mugs",
       "purpose": false,
       "published": true,
-      "description": "Small handled mug glazed deep blue, with horizontal bands, a vertically ribbed body and an exposed clay foot.",
+      "description": "Handled mug glazed deep blue, with horizontal bands, a vertically ribbed body and an exposed clay foot.",
       "height": "",
       "width": "",
       "capacity": "",
@@ -1008,8 +1000,76 @@ window.CATALOG = {
         "images/deep-blue-ribbed-mug.jpg"
       ],
       "imageAlts": {
-        "images/deep-blue-ribbed-mug.jpg": "Small handled mug glazed deep blue, with horizontal bands, vertical ribbing and an exposed clay foot."
+        "images/deep-blue-ribbed-mug.jpg": "Handled mug glazed deep blue, with horizontal bands, vertical ribbing and an exposed clay foot."
+      }
+    },
+    {
+      "id": "41",
+      "title": "Mountain planters",
+      "category": "Planters",
+      "purpose": false,
+      "published": true,
+      "description": "Two speckled brown planters on matching saucers, with carved teal mountain scenes above dark blue ribbed bands.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/carved-mountain-planters-pair.jpg"
+      ],
+      "imageAlts": {
+        "images/carved-mountain-planters-pair.jpg": "Two speckled brown planters in individual matching saucers, carved with teal mountain scenes over dark blue ribbed bands; the left planter has a pink glazed interior."
+      }
+    },
+    {
+      "id": "42",
+      "title": "Carved forest planter",
+      "category": "Planters",
+      "purpose": false,
+      "published": true,
+      "description": "Speckled brown planter with carved teal mountain and evergreen motifs above a dark blue ribbed band.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/carved-forest-planter.jpg"
+      ],
+      "imageAlts": {
+        "images/carved-forest-planter.jpg": "Speckled brown planter with a carved teal mountain and evergreen design above a dark blue ribbed band."
+      }
+    },
+    {
+      "id": "43",
+      "title": "Pink-interior carved bowl",
+      "category": "Bowls",
+      "purpose": false,
+      "published": true,
+      "description": "Wide speckled brown bowl with a glossy pink interior and a carved evergreen pattern with blue ribbed bands on the outside.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/carved-evergreen-bowl-interior-pink.jpg",
+        "images/carved-evergreen-bowl-base-pink.jpg"
+      ],
+      "imageAlts": {
+        "images/carved-evergreen-bowl-interior-pink.jpg": "Overhead view into the wide speckled brown bowl, showing its glossy pink interior.",
+        "images/carved-evergreen-bowl-base-pink.jpg": "Underside of the brown bowl, with a repeating carved green tree pattern and deep blue vertical grooves."
       }
     }
   ]
-}
+};
