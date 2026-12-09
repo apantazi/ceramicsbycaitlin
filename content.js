@@ -814,6 +814,202 @@ window.CATALOG = {
         "images/forest-bowl-blue-interior.jpg": "Wide brown bowl viewed from above, showing a glossy cobalt-blue interior on a blue porch step.",
         "images/forest-bowl-base.jpg": "Forest bowl turned upside down, showing its plain brown foot ring and green tree carvings around the outside."
       }
+    },
+    {
+      "id": "33",
+      "title": "Lilac carved planter",
+      "category": "Planters",
+      "purpose": false,
+      "published": true,
+      "description": "Light lavender glaze, carved scalloped arches and a repeating pointed pattern, shown with a matching saucer.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/lilac-carved-planter.jpg"
+      ],
+      "imageAlts": {
+        "images/lilac-carved-planter.jpg": "Light lavender planter with carved scalloped arches and repeating pointed motifs, displayed on a matching speckled clay saucer."
+      }
+    },
+    {
+      "id": "34",
+      "title": "Teal covered bowl",
+      "category": "Bowls",
+      "purpose": false,
+      "published": true,
+      "description": "A speckled brown covered bowl with a soft pink glazed interior and hand-carved teal motifs.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/teal-covered-bowl.jpg",
+        "images/teal-covered-bowl-detail.jpg"
+      ],
+      "imageAlts": {
+        "images/teal-covered-bowl.jpg": "Speckled brown bowl with a glossy pink interior and a matching domed lid propped against it; both pieces have teal carved motifs.",
+        "images/teal-covered-bowl-detail.jpg": "Close-up of the matching bowl and domed lid, showing the pink glazed interior and carved teal plant-like lines."
+      }
+    },
+    {
+      "id": "35",
+      "title": "Bao Kitty mountain bowls",
+      "category": "Bowls",
+      "purpose": false,
+      "published": true,
+      "description": "Two speckled brown bowls on matching saucers, with carved mountain and evergreen scenes in teal and deep blue. One base is inscribed “BAO KITTY.”",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/bao-kitty-bowls-pair.jpg",
+        "images/bao-kitty-bowl-side.jpg",
+        "images/bao-kitty-bowl-base.jpg"
+      ],
+      "imageAlts": {
+        "images/bao-kitty-bowls-pair.jpg": "Pair of speckled brown bowls on matching saucers, decorated with teal mountain scenes above dark blue ribbed bands; the left bowl has a pink glazed interior.",
+        "images/bao-kitty-bowl-side.jpg": "Speckled brown bowl with carved mountain peaks and evergreen shapes above a dark blue ribbed band.",
+        "images/bao-kitty-bowl-base.jpg": "Underside of a speckled brown bowl with green and blue carved bands and the hand-carved inscription “BAO KITTY.”"
+      }
+    },
+    {
+      "id": "36",
+      "title": "Carved evergreen bowls",
+      "category": "Bowls",
+      "purpose": false,
+      "published": true,
+      "description": "Speckled brown bowls with carved evergreen and mountain patterns, deep blue ribbed bands and differently glazed interiors, one dark and one pink.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/carved-evergreen-bowl-side.jpg",
+        "images/carved-evergreen-bowl-interior-dark.jpg",
+        "images/carved-evergreen-bowl-base-dark.jpg",
+        "images/carved-evergreen-bowl-interior-pink.jpg",
+        "images/carved-evergreen-bowl-base-pink.jpg"
+      ],
+      "imageAlts": {
+        "images/carved-evergreen-bowl-side.jpg": "Side view of a wide brown bowl with carved evergreen trees and mountain peaks above a dark blue ribbed band.",
+        "images/carved-evergreen-bowl-interior-dark.jpg": "Interior of a wide brown bowl with a dark reddish glaze and carved green mountain shapes around the outside.",
+        "images/carved-evergreen-bowl-base-dark.jpg": "Underside of a speckled brown bowl with carved green and blue bands, vertical grooves and a pine-tree pattern.",
+        "images/carved-evergreen-bowl-interior-pink.jpg": "Wide bowl viewed from above, showing a glossy pink interior and a speckled brown rim.",
+        "images/carved-evergreen-bowl-base-pink.jpg": "Underside of a speckled brown bowl with deep blue vertical grooves and a repeating carved green tree pattern."
+      }
+    },
+    {
+      "id": "37",
+      "title": "Go Outside mountain cups",
+      "category": "Mugs",
+      "purpose": false,
+      "published": true,
+      "description": "Three white handleless cups with pale green carved mountain scenes; one is lettered “GO OUTSIDE.”",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/go-outside-mountain-cups.jpg",
+        "images/go-outside-mountain-cups-detail.jpg"
+      ],
+      "imageAlts": {
+        "images/go-outside-mountain-cups.jpg": "Three white handleless cups with carved pale green mountain scenes; the center cup reads “GO OUTSIDE.”",
+        "images/go-outside-mountain-cups-detail.jpg": "The three white mountain cups turned to show their carved designs; “GO OUTSIDE” is inscribed around the foot of the inverted center cup."
+      }
+    },
+    {
+      "id": "38",
+      "title": "Mountain sunrise mug",
+      "category": "Mugs",
+      "purpose": false,
+      "published": true,
+      "description": "Speckled brown mug with a dark glazed interior and a hand-carved teal mountain-and-sun design.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/mountain-sunrise-mug.jpg",
+        "images/mountain-sunrise-mug-interior.jpg",
+        "images/mountain-sunrise-mug-detail.jpg"
+      ],
+      "imageAlts": {
+        "images/mountain-sunrise-mug.jpg": "Speckled brown handled mug with teal carved mountain peaks and a rising sun.",
+        "images/mountain-sunrise-mug-interior.jpg": "Overhead view of the speckled brown mountain mug showing its dark glazed interior and carved teal design around the outside.",
+        "images/mountain-sunrise-mug-detail.jpg": "Close view of the mug’s carved teal sun rising over mountain peaks, with short radiating marks."
+      }
+    },
+    {
+      "id": "39",
+      "title": "Blue sun mug with pink interior",
+      "category": "Mugs",
+      "purpose": false,
+      "published": true,
+      "description": "Speckled brown mug with a carved blue-green sun above curved mountain lines and a glossy pink interior.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/blue-sun-mug-pink-interior.jpg"
+      ],
+      "imageAlts": {
+        "images/blue-sun-mug-pink-interior.jpg": "Speckled brown handled mug with a carved blue-green sun and mountain lines; its interior is glossy pink."
+      }
+    },
+    {
+      "id": "40",
+      "title": "Deep blue ribbed mug",
+      "category": "Mugs",
+      "purpose": false,
+      "published": true,
+      "description": "Small handled mug glazed deep blue, with horizontal bands, a vertically ribbed body and an exposed clay foot.",
+      "height": "",
+      "width": "",
+      "capacity": "",
+      "price": "",
+      "availability": "",
+      "care": "",
+      "shipping": "",
+      "alt": "",
+      "images": [
+        "images/deep-blue-ribbed-mug.jpg"
+      ],
+      "imageAlts": {
+        "images/deep-blue-ribbed-mug.jpg": "Small handled mug glazed deep blue, with horizontal bands, vertical ribbing and an exposed clay foot."
+      }
     }
   ]
-};
+}
